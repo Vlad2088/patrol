@@ -1,7 +1,7 @@
 # Specification Quality Checklist: Production Deployment Infrastructure
 
 **Purpose**: Validate specification completeness and quality before proceeding to planning
-**Created**: 2026-11-28
+**Created**: 2026-11-28 | **Validated**: 2026-11-28 (post-implementation)
 **Feature**: [spec.md](../spec.md)
 
 ## Content Quality
@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain
+- [x] No [NEEDS CLARIFICATION] markers remain — закрыт в research.md D-1 (one-shot migrate-сервис)
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)
@@ -31,5 +31,7 @@
 
 ## Notes
 
-- Остался 1 [NEEDS CLARIFICATION] (User Story 2, сценарий 4): autorun Alembic-миграций при старте контейнера. В Assumptions зафиксирован разумный дефолт (одиночный инстанс → допустимо), финальное решение — на этапе `/speckit-plan`.
-- Технологии упоминаются (PostgreSQL, nginx) только как существующие constraints проекта, зафиксированные конституцией, а не как новые проектные решения.
+- Спецификация реализована (FR-001…FR-012); приёмка — quickstart.md, все 5 проверок пройдены.
+- Единственный NEEDS CLARIFICATION (autorun миграций) закрыт решением D-1 research.md: one-shot сервис migrate, backend зависит от service_completed_successfully.
+- Технологии упоминаются (PostgreSQL, nginx) только как существующие constraints проекта из конституции, не как новые проектные решения.
+

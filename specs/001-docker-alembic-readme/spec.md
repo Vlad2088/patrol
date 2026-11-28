@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-28
 
-**Status**: Draft
+**Status**: Approved (implemented 2026-11-28)
 
 **Input**: User description: "Этап 6: docker-compose, Alembic (вместо create_all), README, инструкция прод-развёртывания"
 
