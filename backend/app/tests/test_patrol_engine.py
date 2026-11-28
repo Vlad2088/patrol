@@ -37,6 +37,8 @@ NOW = datetime(2026, 9, 11, 12, 0, tzinfo=timezone.utc)
 @pytest.fixture()
 def db():
     engine = create_engine("sqlite://")
+    # In-memory тестовый fixture — НЕ путь запуска приложения.
+    # Схема прод/CI создаётся только Alembic (migrations/versions/0001_baseline.py).
     Base.metadata.create_all(engine)
     Session = sessionmaker(bind=engine, expire_on_commit=False)
     session = Session()
