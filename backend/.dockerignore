@@ -1,0 +1,9 @@
+# то, что не должно попадать в образ backend
+.venv
+.env
+.env.local
+__pycache__
+*.pyc
+.pytest_cache
+app/tests
+migrations/versions/__pycache__
